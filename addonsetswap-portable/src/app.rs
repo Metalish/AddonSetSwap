@@ -193,7 +193,7 @@ impl eframe::App for SetSwapApp {
                     Color32::from_rgb(34, 197, 94)
                 };
                 egui::Frame::none()
-                    .stroke(Stroke::new(1.0, color))
+                    .stroke(Stroke::new(1.0_f32, color))
                     .rounding(Rounding::same(6.0))
                     .inner_margin(8.0)
                     .show(ui, |ui| {
@@ -224,7 +224,7 @@ impl eframe::App for SetSwapApp {
 
                             egui::Frame::none()
                                 .fill(Color32::from_rgb(19, 26, 34))
-                                .stroke(Stroke::new(1.0, Color32::from_rgb(30, 41, 54)))
+                                .stroke(Stroke::new(1.0_f32, Color32::from_rgb(30, 41, 54)))
                                 .rounding(Rounding::same(8.0))
                                 .inner_margin(12.0)
                                 .show(ui, |ui| {
@@ -298,7 +298,7 @@ impl eframe::App for SetSwapApp {
                         for b in backups {
                             egui::Frame::none()
                                 .fill(Color32::from_rgb(19, 26, 34))
-                                .stroke(Stroke::new(1.0, Color32::from_rgb(30, 41, 54)))
+                                .stroke(Stroke::new(1.0_f32, Color32::from_rgb(30, 41, 54)))
                                 .rounding(Rounding::same(8.0))
                                 .inner_margin(12.0)
                                 .show(ui, |ui| {
