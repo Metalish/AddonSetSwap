@@ -48,7 +48,7 @@ pub struct SwapOutcome {
 /// Returns true if any World of Warcraft client executable is currently running.
 pub fn is_wow_running() -> bool {
     let mut sys = System::new_all();
-    sys.refresh_processes(sysinfo::ProcessesToUpdate::All, true);
+    sys.refresh_processes(sysinfo::ProcessesToUpdate::All);
     let targets = ["wow.exe", "wowclassic.exe", "wowt.exe", "wowb.exe", "world of warcraft"];
     sys.processes().values().any(|p| {
         let name = p.name().to_string_lossy().to_lowercase();
