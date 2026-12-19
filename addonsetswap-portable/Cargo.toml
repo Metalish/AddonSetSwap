@@ -20,7 +20,7 @@ walkdir = "2.5"
 sysinfo = "0.31"
 chrono = { version = "0.4", features = ["serde"] }
 anyhow = "1.0"
-sha2 = "0.10"
+#sha2 = "0.10"
 directories = "5.0"
 
 [profile.release]
