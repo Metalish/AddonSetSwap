@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "description": "AddonSetSwap — Fast portable WoW addon-set manager with atomic swaps and automatic rollback.",
+  "homepage": "https://github.com/your-username/AddonSetSwap",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/your-username/AddonSetSwap/releases/download/v0.2.0/addonsetswap-windows-x64-portable.exe",
+      "hash": "REPLACE_WITH_SHA256_FROM_RELEASE"
+    }
+  },
+  "bin": "addonsetswap-windows-x64-portable.exe",
+  "persist": "addonsetswap.json",
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/your-username/AddonSetSwap/releases/download/v$version/addonsetswap-windows-x64-portable.exe"
+      }
+    }
+  }
+}
